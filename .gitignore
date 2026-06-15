@@ -1,0 +1,26 @@
+# 大文件 / 图片（原始素材不进 git）
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.pptx
+*.mp3
+*.wav
+*.mp4
+
+# 但保留可视化产出目录结构
+!visuals/**/.gitkeep
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.bak
+*~
+
+# 环境文件
+.env
+.env.local
